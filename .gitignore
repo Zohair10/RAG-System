@@ -1,0 +1,17 @@
+# env files
+.env
+.env.*
+
+# macOS clutter
+.DS_Store
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# build output (add if you generate any)
+dist
+
+# node modules
+node_modules
